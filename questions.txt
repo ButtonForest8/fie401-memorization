@@ -222,15 +222,10 @@ Since our models are not linear, the marginal effect depends on the characterist
 Maximum likelihood estimator. Given the data you actually observed, which coefficients would have made that data most likely to happen? You then pick the exact coefficient values that reach the peak of that likelihood score, declaring them the best fit for our logit or probit model. 
 
 
-
-
-
-
-
 33. What is McFadden R-squared? Why is simple R-squared bad?
 
 
-McFadden R-squared is a goodness-of-fit measure for logit and probit models. It compares how much better our unconstrained model is to a baseline, constrained model with no predictor variables (just a constant). Simple R-squared can be inaccurate. As an example, if 1% of all loans a bank issues default, and the bank decides to just write loans to everyone, on the surface, it’s a good strategy since they’re right 99% of all times, but it fails exactly where it should be careful. Furthermore simple R-squared assumes a linear model and normal distribution of errors but these models built for binary outcomes are strictly bounded between 0 and 1 and could have binary residual distribution.
+McFadden R-squared is a goodness-of-fit measure for logit and probit models. It compares how much better our unconstrained model is to a baseline, constrained model with no predictor variables (just a constant). Simple R-squared can be misleading as it doesn't account for the fact that the dependent variable is binary. It assumes a linear model and normal distribution of errors but these models built for binary outcomes are strictly bounded between 0 and 1 and could have binary residual distribution.
 
 
 34. How do you test hypotheses in logit and probit? [LR-test, intuition behind its construction]
