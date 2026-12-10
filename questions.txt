@@ -285,7 +285,7 @@ In the simple OLS assumption, since simple OLS is not panel data, it is sufficie
 42. Clustered standard errors. Why do we need them?
 
 
-The problem becomes that we previously used heteroscedastic standard errors. In a panel setting, these standard errors imply that errors in the regression are independent. What clustered standard errors do is that we now allow the standard errors of an entity to be correlated between time periods. In practice, we estimate extra errors in the variance-covariance matrix of the error terms. It is better to correct for clustering rather than not, since adding it does no harm. The rule of thumb is that we need at least 50 clusters since we rely on the central limit theorem.
+The problem becomes that we previously used heteroscedastic standard errors. In a panel setting, these standard errors imply that errors in the regression are independent. What clustered standard errors do is that we now allow the errors of an entity to be correlated between time periods. In practice, we estimate extra errors in the variance-covariance matrix of the error terms. It is better to correct for clustering rather than not, since adding it does no harm. The rule of thumb is that we need at least 50 clusters since we rely on the central limit theorem.
 
 
 ________________
