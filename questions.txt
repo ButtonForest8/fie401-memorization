@@ -315,7 +315,7 @@ After finding day 0, we go back a certain time period and find an estimation win
 46. Why do we need an estimation window?
 
 
-2 reasons. Firstly, estimation windows allow us to find a normal return model for the stock, such that we can find market beta for instance. This is useful because if the event day was a day where the market did very well, the abnormal returns should account for that. Secondly, we get the variance of the noise as a proxy of the uncertainty. So when we create a t-statistic to determine significance of our abnormal returns, the denominator will be the daily volatility of the stock prices from our estimation window.
+2 reasons. Firstly, estimation windows allow us to find a normal return model for the stock, such that we can find market beta for instance. This is useful because if the event day was a day where the market did very well, the abnormal returns should account for that. Secondly, we get the variance of the noise as a proxy of the uncertainty. So when we create a t-statistic to determine significance of our abnormal returns, the denominator will be the daily volatility of the residual of the stock prices from our estimation window.
 
 
 47. How do we assess whether an event leads to a significant market reaction?
